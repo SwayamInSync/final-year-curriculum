@@ -1,197 +1,208 @@
 ---
-title: "Programme Handbook"
+title: "Student Guide"
 nav_order: 1
 permalink: "/"
 ---
 
 # Final-Year Career Readiness Programme
 
-## Programme Handbook
+A 36-week plan that takes you from Python basics to being ready for software engineering, ML engineering, and AI engineering interviews. You follow two tracks in parallel, every week. Every resource you need is free.
 
-| | |
-|---|---|
-| **Programme** | Final-Year Career Readiness Programme (CRP) |
-| **Level** | Undergraduate, final year (Computer Science / IT / allied branches) |
-| **Duration** | 36 instructional weeks + 4 buffer weeks, in two terms |
-| **Total credits** | 33 credits (1 credit = 30 notional learning hours) |
-| **Weekly load** | 25–28 hours (Track A ≈ 12 h, Track B ≈ 13–15 h) |
-| **Mode** | Self-paced study with weekly cohort sessions, peer assessment, and proctored tests |
-| **Resource policy** | Every prescribed resource is free to access |
+**By the end you will have:**
+- solved about 700 problems, from beginner exercises to contest-level hard problems
+- covered OS, DBMS, networks, and OOP to interview depth
+- built and deployed four projects: a backend service, two ML systems, and an agentic AI application
+- practised system design
+- sat twelve scored mock interviews
+- a finished resume and portfolio
+
+This page tells you exactly what to do and when. Read it once fully before week 1.
 
 ---
 
-## 1. Programme aim
+## The two tracks
 
-To prepare final-year students for software engineering, machine learning, and AI engineering roles. Graduates of the programme should clear online assessments, technical interviews, and design interviews, and should ship production-quality software on joining.
+| | Track A: Problem Solving and Placement | Track B: Engineering and Career Preparation |
+|---|---|---|
+| **What it builds** | Coding-round skill: Python, data structures and algorithms, contest speed, plus the placement process | Everything else interviews and jobs test: core CS, ML and AI, agentic AI, system design, interview performance |
+| **Time** | About 2 hours a day (≈ 12 h/week) | About 2 hours a day plus a weekend project block (≈ 13 h/week) |
+| **Courses** | [A1 Python](track-a/A1-python-fundamentals.md) → [A2 DSA](track-a/A2-dsa.md) → [A3 Advanced](track-a/A3-advanced-problem-solving-cp.md) → [A4 Placement](track-a/A4-portfolio-placement.md) | [B0 Foundations](track-b/B0-software-engineering-foundations.md) → [B1 Core CS](track-b/B1-core-cs.md) → [B2 ML & AI](track-b/B2-machine-learning-ai.md) → [B3 Agentic AI](track-b/B3-agentic-ai.md) → [B4 System Design](track-b/B4-system-design.md) → [B5 Interviews](track-b/B5-technical-interview-prep.md) |
 
-## 2. Programme Outcomes (POs)
+**Why two tracks at once:** coding skill needs daily practice over months; it can't be crammed. Running DSA alongside everything else means it keeps compounding while you learn CS, ML, and AI. Each track only moves forward. You are always in exactly one Track A course and one Track B course, so on any given day you know what to work on.
 
-On completing the programme, a student will be able to:
+**Total time:** about 25 hours a week (3.5 hours a day, more on weekends). If you can only manage less, see [Falling behind](#if-you-fall-behind).
 
-| Code | Programme Outcome |
-|------|-------------------|
-| PO1 | Write correct, idiomatic, tested Python programs. |
-| PO2 | Analyse computational problems and design efficient algorithms using standard data structures and paradigms. |
-| PO3 | Explain and apply the core principles of operating systems, databases, computer networks, and object-oriented design. |
-| PO4 | Build, test, containerise, and deploy software services using industry-standard tools. |
-| PO5 | Build, evaluate, and deploy machine learning, deep learning, and LLM-based systems. |
-| PO6 | Design scalable systems and justify architectural trade-offs. |
-| PO7 | Communicate technical reasoning clearly and present themselves professionally in recruitment processes. |
+---
 
-## 3. Programme structure
+## How the year is organised
 
-The programme has two parallel tracks. Each track is a sequence of courses; a course starts only after its prerequisite is complete.
+The 36 weeks fall into five phases. Each phase pairs a Track A course with a Track B course that supports it.
 
-### Track A: Problem Solving and Placement
+| Phase | Weeks | Track A | Track B | You come out with |
+|-------|-------|---------|---------|-------------------|
+| 1. Foundations | 1–4 | A1 Python (weeks 1–3), then A2 begins (week 4) | B0 Git, Linux, SQL, APIs, Docker | Fluent Python; Project 0 (a deployed API) |
+| 2. Core skills | 5–12 | A2: arrays to binary trees | B1 OS, DBMS, networks, OOP and LLD | Half of DSA done; all core CS subjects done |
+| 3. Depth | 13–24 | A2: trees to DP, then revision (ends week 22); A3 begins (week 23) | B2 Machine learning, deep learning, LLMs, MLOps | DSA complete; Projects 1 and 2 (deployed ML) |
+| 4. Advanced | 25–30 | A3 Advanced problem solving | B3 Agentic AI | Contest-level skill; Project 3 (agentic AI app) |
+| 5. Placement | 31–36 | A4 Portfolio, aptitude, assessments, applications | B4 System design (31–34), then B5 interview intensive (35–36) | Interview-ready; applications under way |
 
-| Code | Course | Weeks | Credits | Prerequisite | Syllabus |
-|------|--------|-------|---------|--------------|----------|
-| CRP-A1 | Programming in Python | 1–3 | 1 | — | [A1](track-a/A1-python-fundamentals.md) |
-| CRP-A2 | Data Structures and Algorithms | 4–22 | 8 | CRP-A1 | [A2](track-a/A2-dsa.md) |
-| CRP-A3 | Advanced Problem Solving | 23–30 | 3 | CRP-A2 | [A3](track-a/A3-advanced-problem-solving-cp.md) |
-| CRP-A4 | Professional Portfolio and Placement Preparation | 31–36 * | 3 | CRP-A2 | [A4](track-a/A4-portfolio-placement.md) |
+Weeks 37–40 are buffer weeks for catching up.
 
-### Track B: Engineering and Career Preparation
+Two things run across phases rather than inside one:
+- **Placement preparation** (part of A4): resume version 1 in week 8, version 2 in week 20, and 30 minutes of aptitude practice every day from week 8.
+- **Mock interviews** (part of B5): one every two weeks from week 21, then several in weeks 35–36.
 
-| Code | Course | Weeks | Credits | Prerequisite | Syllabus |
-|------|--------|-------|---------|--------------|----------|
-| CRP-B0 | Software Engineering Foundations | 1–4 | 2 | — | [B0](track-b/B0-software-engineering-foundations.md) |
-| CRP-B1 | Core Computer Science for Interviews | 5–12 | 4 | CRP-B0 | [B1](track-b/B1-core-cs.md) |
-| CRP-B2 | Machine Learning and Artificial Intelligence | 13–24 | 5 | CRP-A1, CRP-B0 | [B2](track-b/B2-machine-learning-ai.md) |
-| CRP-B3 | Agentic AI and AI-Powered Applications | 25–30 | 3 | CRP-B2 | [B3](track-b/B3-agentic-ai.md) |
-| CRP-B4 | System Design | 31–34 | 2 | CRP-B1 | [B4](track-b/B4-system-design.md) |
-| CRP-B5 | Technical Interview Practicum | 35–36 * | 2 | CRP-A2, CRP-B1 | [B5](track-b/B5-technical-interview-prep.md) |
+---
 
-\* CRP-A4 and CRP-B5 also include activities spread across the year (resume drafts from week 8, mock interviews from week 21). Each syllabus lists these.
+## A typical week
 
-### Changes from the original outline
+| When | Track A | Track B |
+|------|---------|---------|
+| **Monday–Friday** | ~2 hours. Watch that day's prescribed lecture (30–45 min), then solve the day's problems. | ~2 hours. That day's lecture or reading, then the lab exercise. |
+| **Saturday** | Every other week: LeetCode Biweekly Contest (8:00 PM IST). Otherwise, timed practice. | Project work, 3–4 hours. |
+| **Sunday** | LeetCode Weekly Contest (8:00 AM IST), then upsolve the problems you missed. Re-solve problems due from your problem log. | Weekly review: tidy notes, review flashcards, read next week's plan. |
+| **Every day from week 8** | 30 minutes of aptitude practice (A4) | — |
 
-| Change | Reason |
-|--------|--------|
-| Added **CRP-B0 Software Engineering Foundations** (Git, Linux, SQL, REST APIs, Docker, CI, deployment) | Every later project depends on these skills. |
-| Ordered Track B as Core CS → ML → Agentic AI → System Design | Core CS (OS, DBMS, networks, OOP, SQL) is tested in the first technical round of most campus recruitment. |
-| Added **OOP and Low-Level Design** and **SQL** explicitly | Asked in nearly every SDE interview; missing from the outline. |
-| Projects are built in Track B courses; CRP-A4 covers presentation and the recruitment process | Avoids duplication. |
-| Interview practice runs as a practicum from week 21 | Interview performance improves through repetition, not a single late block. |
-| Added aptitude preparation to CRP-A4 | Many campus drives filter on aptitude before coding rounds. |
+Contests start in **week 8**. Before that, use the Saturday and Sunday Track A slots to finish the week's problems.
 
-## 4. Academic calendar
+Track A in the morning and Track B in the evening works well. Problem solving needs a fresh mind; lectures and labs tolerate tiredness better.
 
-**Term I: weeks 1–18. Term II: weeks 19–36. Buffer: weeks 37–40.**
+---
 
-| Week | Track A | Track B | Assessments and deliverables |
-|------|---------|---------|------------------------------|
-| 1 | A1 Unit 1: Core language | B0 Unit 1: Shell, Git, GitHub | |
-| 2 | A1 Unit 2: Structuring programs | B0 Unit 2: SQL | |
-| 3 | A1 Unit 3: Python for DSA | B0 Unit 3: HTTP, REST, FastAPI | A1 end-course exam |
-| 4 | A2 Unit 1: Complexity, sorting, arrays I | B0 Unit 4: Docker, CI, deployment | B0 end-course exam; Project 0 |
-| 5 | A2 Unit 1: Arrays II, hashing, binary search I | B1 Unit 1: OS I | |
-| 6 | A2 Unit 1: Binary search II, strings | B1 Unit 1: OS II | |
-| 7 | A2 Unit 2: Recursion and backtracking | B1 Unit 1: OS III | B1 Test 1 (OS) |
-| 8 | A2 Unit 2: Linked lists | B1 Unit 2: DBMS I | Contest participation begins; Resume v1 |
-| 9 | A2 Unit 2: Bit manipulation, greedy | B1 Unit 2: DBMS II | B1 Test 2 (DBMS) |
-| 10 | A2 Unit 3: Sliding window, two pointers | B1 Unit 3: Networks I | |
-| 11 | A2 Unit 3: Stacks and queues | B1 Unit 3: Networks II | B1 Test 3 (CN) |
-| 12 | A2 Unit 4: Binary trees I | B1 Unit 4: OOP and LLD | B1 end-course exam |
-| 13 | A2 Unit 4: Binary trees II, BST | B2 Unit 1: Math for ML, data handling | A2 mid-course test |
-| 14 | A2 Unit 4: Heaps | B2 Unit 1: EDA, feature engineering | |
-| 15 | A2 Unit 5: Graphs I | B2 Unit 2: Supervised learning I | |
-| 16 | A2 Unit 5: Graphs II | B2 Unit 2: Supervised learning II | |
-| 17 | A2 Unit 6: Dynamic programming I | B2 Unit 2: Unsupervised learning, tuning | Project 1 |
-| 18 | A2 Unit 6: Dynamic programming II | B2 Unit 3: Deep learning I | B2 mid-course test |
-| 19 | A2 Unit 6: Dynamic programming III | B2 Unit 3: Deep learning II | |
-| 20 | A2 Unit 7: Tries, strings, maths, design | B2 Unit 3: Deep learning III | Resume v2 |
-| 21 | A2 Unit 7: Revision, mock assessments | B2 Unit 4: LLMs I | Mock interview 1 |
-| 22 | A2 Unit 7: Revision | B2 Unit 4: LLMs II | A2 end-course exam |
-| 23 | A3 Unit 1: Method, sorting and searching | B2 Unit 5: MLOps I | Mock 2 |
-| 24 | A3 Unit 2: Number theory, combinatorics | B2 Unit 5: MLOps II | B2 end-course exam; Project 2 |
-| 25 | A3 Unit 3: Advanced graphs | B3 Unit 1: LLM APIs, prompting | Mock 3 |
-| 26 | A3 Unit 4: Range queries | B3 Unit 2: RAG | |
-| 27 | A3 Unit 5: Advanced DP I | B3 Unit 2: Evaluation | Mock 4; B3 mid-course test |
-| 28 | A3 Unit 5: Advanced DP II | B3 Unit 3: Agents and tool use | |
-| 29 | A3 Unit 6: Strings, game theory | B3 Unit 3: Frameworks, multi-agent | Mock 5 |
-| 30 | A3 Unit 6: Contest practice | B3 Unit 4: Production | A3 and B3 end-course exams; Project 3 |
-| 31 | A4 Unit 1: Portfolio and resume | B4 Unit 1: Fundamentals | Mock 6 |
-| 32 | A4 Unit 2: Aptitude | B4 Unit 2: Design problems I | |
-| 33 | A4 Unit 3: Online assessments | B4 Unit 2: Design problems II | Mock 7 |
-| 34 | A4 Unit 4: Job search | B4 Unit 3: LLD and design practice | B4 end-course exam |
-| 35 | A4 Unit 4: Applications (continued) | B5 Intensive I | Mocks 8–10 |
-| 36 | A4 end-course review | B5 Intensive II | Mocks 11–12; Final Readiness Review |
+## Week-by-week plan
 
-## 5. Resource policy
+Each line tells you which part of which course to do. The course page has the detail: the exact lectures, problems, and lab tasks for that week.
 
-1. **One prescribed resource per learning need.** Each syllabus names a single primary resource for lectures and a single resource for practice. Students complete the prescribed resources in full. Nothing else is required.
-2. **Optional reading** (textbooks, alternative lectures) is listed separately in each syllabus. It is for depth or for students who need another explanation. No assessment depends on it.
-3. **Free access.** All prescribed resources are free. Where a platform has a paid tier (for example, LeetCode Premium or TUF+), the syllabus states the free route.
+| Week | Track A | Track B | Due this week |
+|------|---------|---------|---------------|
+| 1 | A1: Python core language | B0: Shell, Git, GitHub | |
+| 2 | A1: Program structure, OOP, testing | B0: SQL | |
+| 3 | A1: Python for problem solving | B0: HTTP, REST, FastAPI | A1 final test |
+| 4 | A2: Complexity, sorting, arrays I | B0: Docker, CI, deployment | **Project 0** deployed; B0 final test |
+| 5 | A2: Arrays II, hashing, binary search I | B1: OS: processes and scheduling | |
+| 6 | A2: Binary search II, strings | B1: OS: concurrency and deadlocks | |
+| 7 | A2: Recursion and backtracking | B1: OS: memory and storage | OS test |
+| 8 | A2: Linked lists | B1: DBMS: design | First weekly contest; resume v1; daily aptitude begins |
+| 9 | A2: Bit manipulation, greedy | B1: DBMS: internals and NoSQL | DBMS test |
+| 10 | A2: Sliding window, two pointers | B1: Networks: lower layers | |
+| 11 | A2: Stacks and queues | B1: Networks: application layer, security | Networks test |
+| 12 | A2: Binary trees I | B1: OOP and low-level design | B1 final test |
+| 13 | A2: Binary trees II, BST | B2: Math for ML, data handling | A2 mid-course test |
+| 14 | A2: Heaps | B2: EDA, feature engineering | |
+| 15 | A2: Graphs I | B2: Supervised learning I | |
+| 16 | A2: Graphs II | B2: Supervised learning II | |
+| 17 | A2: Dynamic programming I | B2: Unsupervised learning, tuning | **Project 1** (tabular ML) deployed |
+| 18 | A2: Dynamic programming II | B2: Deep learning I | B2 mid-course test |
+| 19 | A2: Dynamic programming III | B2: Deep learning II | |
+| 20 | A2: Tries, string algorithms, maths, design | B2: Deep learning III | Resume v2; LinkedIn complete |
+| 21 | A2: Timed revision (Grind 75), mock assessments | B2: Transformers and LLMs I | Mock interview 1 |
+| 22 | A2: Re-solve problem log | B2: Transformers and LLMs II | A2 final test |
+| 23 | A3: Contest technique | B2: MLOps I | Mock 2 |
+| 24 | A3: Number theory, combinatorics | B2: MLOps II | **Project 2** (DL or LLM) deployed; B2 final test |
+| 25 | A3: Advanced graphs | B3: LLM APIs, prompting | Mock 3 |
+| 26 | A3: Range queries | B3: Retrieval (RAG) | |
+| 27 | A3: Advanced DP I | B3: Evaluation | Mock 4; B3 mid-course test |
+| 28 | A3: Advanced DP II | B3: Agents, tool use, MCP | |
+| 29 | A3: Strings, game theory | B3: Frameworks, multi-agent | Mock 5 |
+| 30 | A3: Contest practice | B3: Production | **Project 3** (agentic app) deployed; A3 and B3 final tests |
+| 31 | A4: Portfolio and resume | B4: System design fundamentals | Final resume; Mock 6 |
+| 32 | A4: Aptitude intensive | B4: Design problems I | |
+| 33 | A4: Online assessments, company research | B4: Design problems II | Mock 7 |
+| 34 | A4: Applications and referrals | B4: LLD and design practice | B4 final test |
+| 35 | B5 intensive (uses both slots) | B5 intensive | Mocks 8–10 |
+| 36 | B5 intensive (uses both slots) | B5 intensive | Mock 11; **final readiness panel** (Mock 12) |
 
-## 6. Assessment regulations
+In weeks 35–36 the interview intensive takes over both time slots. Keep your A4 applications going on the side, about 30 minutes a day.
 
-Unless a syllabus states otherwise, each course is assessed as follows:
+---
 
-| Component | Weight | Description |
-|-----------|--------|-------------|
-| Continuous assessment | 30% | Weekly practice completion, quizzes, contest participation, lab submissions |
-| Mid-course test | 20% | Proctored, closed-book (courses of 6+ weeks only; otherwise merged into continuous assessment) |
-| Project / practical | 20% | Course project or practical examination |
-| End-course examination | 30% | Proctored; written, coding, or viva as specified |
+## How to use a course page
 
-**Grading:**
+Every course page has the same sections. Here is what each one means for you:
 
-| Score | Grade |
-|-------|-------|
-| ≥ 85 | Distinction |
-| 70–84 | Merit |
-| 50–69 | Pass |
-| < 50 | Fail |
+| Section | What to do with it |
+|---------|--------------------|
+| **Prescribed resources** | Your study material. Complete all of it. There is exactly one resource for each need, so you never have to choose. |
+| **Optional reading** | Skip it unless a topic isn't clicking and you want a second explanation. Nothing depends on it. |
+| **Syllabus / weekly schedule** | Your to-do list for each week: which lectures, which problems, which lab tasks. |
+| **Assessment** | How to test yourself. Each test describes its format, so you can sit it under timed conditions on your own or with a friend. |
+| **Completion requirements** | The checklist for moving on. Don't start the next course in a track until this list is done. |
 
-A student must score at least 40% in the end-course examination to pass. A student who fails may retake the end-course examination once, during the buffer weeks.
+---
 
-**Academic integrity:** AI assistants and solution sites are not permitted during tests, examinations, or mock interviews. In project work, AI coding tools are permitted; students must disclose where they used them (see CRP-B0 Unit 4).
+## Rules that make this work
 
-## 7. Programme completion criteria
+1. **Follow the prescribed resource and nothing else.** Switching between YouTube channels and problem sheets is the most common way students lose months. Everything here was chosen so that one source per need is enough.
+2. **Use the 30-minute rule.** If a problem is unsolved after 30 minutes, read the solution and understand it. Then close it and write the solution yourself from memory.
+3. **Keep a problem log.** Record every problem you couldn't solve on your own, with the idea you missed. Re-solve it after 3 days, 7 days, and 21 days. This is how patterns stick. A spreadsheet is enough.
+4. **No AI help while practising problems or taking tests.** AI coding tools are fine for project work (see [B0](track-b/B0-software-engineering-foundations.md)). They are not fine when you are building the skill an interview will test.
+5. **Deploy every project.** A project with a live link, tests, and a clear README counts on your resume. A notebook on your laptop doesn't.
+6. **Think aloud from day one.** Explain your approach out loud while you solve, even alone. Interviews test this, and it takes months to become natural.
+7. **Keep the order.** Courses build on each other. B2 needs your Python and APIs; B4 needs B1. Don't skip ahead.
 
-A student completes the programme on passing all ten courses and meeting the following:
+---
 
-| Area | Requirement |
-|------|-------------|
-| Problem solving | All prescribed problems in CRP-A1 to CRP-A3 solved (≈ 700, of which ≈ 80 are beginner exercises); LeetCode contest rating ≥ 1700 or Codeforces rating ≥ 1400 |
-| Fundamentals | All CRP-B1 tests passed; six LLD problems implemented |
-| Projects | Projects 0–3 deployed, each with tests, CI, documentation, and a public demo |
-| Interviews | Twelve mock interviews completed; final three rated "Hire" on the CRP-B5 rubric |
-| Professional | Final resume approved; GitHub and LinkedIn profiles complete; aptitude test ≥ 75% |
+## Before week 1: accounts to create
 
-## 8. Programme Outcome mapping
+All free:
 
-Correlation of each course with each programme outcome: 3 = high, 2 = medium, 1 = low, – = none.
+| Account | Used in |
+|---------|---------|
+| [GitHub](https://github.com/) | Every project; your portfolio; submitting CS50P problem sets (A1). Claim [GitHub Education](https://education.github.com/) benefits with your college email. |
+| [LeetCode](https://leetcode.com/) | A2, A3 practice and weekly contests |
+| [takeUforward](https://takeuforward.org/) | Tracking progress on Striver's A2Z sheet (A1, A2) |
+| [CSES](https://cses.fi/) | A2, A3 practice |
+| [Codeforces](https://codeforces.com/) and [AtCoder](https://atcoder.jp/) | A3 contests and the DP contest |
+| [Kaggle](https://www.kaggle.com/) | B2 courses, datasets, free GPUs |
+| [Hugging Face](https://huggingface.co/) | B2, B3 models and free app hosting |
+| [Google Colab](https://colab.research.google.com/) | B2 notebooks with free GPUs |
 
-| Course | PO1 | PO2 | PO3 | PO4 | PO5 | PO6 | PO7 |
-|--------|-----|-----|-----|-----|-----|-----|-----|
-| CRP-A1 | 3 | 1 | – | 1 | – | – | – |
-| CRP-A2 | 2 | 3 | – | – | – | – | 1 |
-| CRP-A3 | 2 | 3 | – | – | – | – | – |
-| CRP-A4 | – | 1 | – | 1 | – | – | 3 |
-| CRP-B0 | 2 | – | 1 | 3 | – | 1 | – |
-| CRP-B1 | 1 | 1 | 3 | 1 | – | 2 | 1 |
-| CRP-B2 | 2 | 1 | – | 2 | 3 | 1 | – |
-| CRP-B3 | 2 | – | – | 3 | 3 | 2 | – |
-| CRP-B4 | – | 1 | 2 | 2 | 1 | 3 | 2 |
-| CRP-B5 | 1 | 2 | 2 | – | 1 | 2 | 3 |
+You also need a laptop that can run Python, VS Code, and Docker. Any recent laptop with 8 GB of RAM works; GPU-heavy work runs on Colab or Kaggle.
 
-## 9. Weekly study pattern
+---
 
-| Day | Track A (≈ 2 h) | Track B (≈ 2 h) |
-|-----|-----------------|-----------------|
-| Monday–Friday | Prescribed lecture, then 2–4 practice problems | Prescribed lecture or reading, then lab exercise |
-| Saturday | LeetCode Biweekly Contest (alternate weeks) or timed practice | Project work (3–4 h) |
-| Sunday | LeetCode Weekly Contest, then upsolving and weekly revision | Weekly review: notes, flashcards, plan for next week |
+## If you fall behind
 
-Students maintain two records throughout the programme. They are part of continuous assessment.
+- **Use the buffer.** Weeks 37–40 are there to absorb slippage. Falling one or two weeks behind is normal.
+- **When catching up, protect Track A.** DSA skill fades fastest without daily practice. In a busy week, shorten Track B (watch lectures at 1.5× speed) and keep at least an hour of Track A daily.
+- **If you have fewer hours overall,** slow both tracks by the same amount rather than dropping one. At about 18 hours a week, the 36 weeks become about 50. Start the summer before final year if you can.
 
-- **Problem log:** every problem not solved independently, with the missed idea and dates for re-solving (day 3, day 7, day 21).
-- **Learning journal:** one paragraph per week on what was learned and what remains unclear.
+## If placement season starts early
 
-## 10. Delivery for institutions
+Many campus drives begin early in the final year. The minimum for most SDE interviews is:
+- A2 through dynamic programming (week 19);
+- all of B1 Core CS (week 12);
+- B0 SQL (week 2).
 
-- Cohorts are divided into pods of 4–5 students with a weekly one-hour pod session (progress review and one problem walkthrough each).
-- A faculty coordinator or senior mentor conducts proctored tests, reviews projects, and leads the final readiness panel.
-- Mock interviews from week 21 pair students in rotation, using the CRP-B5 rubric.
+If drives start before week 24, pull these forward and run them alongside your current courses:
+
+| Pull forward | From | Start it by |
+|--------------|------|-------------|
+| Resume, LinkedIn, GitHub profile | [A4 Unit 1](track-a/A4-portfolio-placement.md) | Week 8 |
+| Aptitude, 30 minutes a day | [A4 Unit 2](track-a/A4-portfolio-placement.md) | Week 8 |
+| Online assessment practice | [A4 Unit 3](track-a/A4-portfolio-placement.md) | Two weeks before the first drive |
+| Behavioural story bank and project briefs | [B5 Units 3–4](track-b/B5-technical-interview-prep.md) | Week 14 |
+| Weekly mock interviews with a friend | [B5](track-b/B5-technical-interview-prep.md) | Week 16 |
+
+---
+
+## Studying alone or with others
+
+You can do the whole programme alone. Two parts go much better with other people:
+- **Mock interviews** need an interviewer. Pair up with a classmate following the same plan and take turns, using the scoring rubric in [B5](track-b/B5-technical-interview-prep.md).
+- **A weekly check-in** with two or three friends (30 minutes: what you finished, where you're stuck) is the best protection against drifting.
+
+Faculty or institutions running this as a formal programme: see the [Programme Handbook](handbook.md) for outcomes, credits, assessment regulations, and delivery guidance.
+
+---
+
+## You're ready when
+
+- You can solve an unseen LeetCode medium in 25 minutes while explaining your reasoning aloud, most of the time.
+- Your LeetCode contest rating is 1700+ (or Codeforces 1400+).
+- You can answer OS, DBMS, networks, and OOP questions without notes, and write SQL live.
+- Four deployed projects are on your GitHub, and you can defend each for ten minutes.
+- You can run a 45-minute system design discussion using the method in [B4](track-b/B4-system-design.md).
+- Your last three mock interviews were rated "Hire".
+
+**Start with week 1:** [A1 Programming in Python](track-a/A1-python-fundamentals.md) and [B0 Software Engineering Foundations](track-b/B0-software-engineering-foundations.md).

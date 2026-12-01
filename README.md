@@ -13,7 +13,9 @@ A 36-week, two-track curriculum that prepares final-year students for software e
 | | [B4 · System Design](track-b/B4-system-design.md) |
 | | [B5 · Technical Interview Practicum](track-b/B5-technical-interview-prep.md) |
 
-Start with the [Programme Handbook](index.md): aims, outcomes, academic calendar, assessment regulations, and completion criteria.
+**Students:** start with the [Student Guide](index.md). It explains how to follow both tracks in parallel, with a week-by-week plan.
+
+**Faculty and institutions:** the [Programme Handbook](handbook.md) has the programme outcomes, credits, assessment regulations, and delivery guidance.
 
 The website is built with GitHub Pages and the [Just the Docs](https://just-the-docs.com/) theme from the Markdown files in this repository. Edits pushed to `main` are published automatically.
 
