@@ -6,6 +6,7 @@
 .side-bar .site-header {
   height: auto;
   min-height: $header-height;
+  max-height: none;
 }
 
 .side-bar .site-title {
