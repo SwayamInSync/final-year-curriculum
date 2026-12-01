@@ -16,3 +16,11 @@ A 36-week, two-track curriculum that prepares final-year students for software e
 Start with the [Programme Handbook](index.md): aims, outcomes, academic calendar, assessment regulations, and completion criteria.
 
 The website is built with GitHub Pages and the [Just the Docs](https://just-the-docs.com/) theme from the Markdown files in this repository. Edits pushed to `main` are published automatically.
+
+## License
+
+This curriculum is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit, link to the license, and indicate if changes were made.
+
+Suggested attribution: *"Final-Year Career Readiness Programme" by Swayam (@SwayamInSync), https://github.com/SwayamInSync/final-year-curriculum, licensed under CC BY 4.0.*
+
+The license covers this curriculum's text and structure only. The external courses, videos, books, and problem sets it links to belong to their respective owners and are governed by their own terms.

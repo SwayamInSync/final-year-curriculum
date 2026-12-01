@@ -25,7 +25,7 @@ gh_edit_repository: "https://github.com/SwayamInSync/final-year-curriculum"
 gh_edit_branch: "main"
 gh_edit_view_mode: "tree"
 
-footer_content: "Every prescribed resource is free to access. Content may be reused with attribution."
+footer_content: 'Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Linked external resources belong to their respective owners.'
 
 exclude:
   - README.md
