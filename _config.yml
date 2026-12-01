@@ -1,0 +1,31 @@
+title: Final-Year Career Readiness Programme
+description: A 36-week, two-track curriculum for final-year students covering DSA, core CS, ML and AI, agentic AI, system design, and interview preparation, built entirely on free resources.
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+  - jekyll-seo-tag
+
+relative_links:
+  enabled: true
+  collections: false
+
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "View on GitHub": "https://github.com/SwayamInSync/final-year-curriculum"
+aux_links_new_tab: true
+
+gh_edit_link: true
+gh_edit_link_text: "Edit this page on GitHub"
+gh_edit_repository: "https://github.com/SwayamInSync/final-year-curriculum"
+gh_edit_branch: "main"
+gh_edit_view_mode: "tree"
+
+footer_content: "Every prescribed resource is free to access. Content may be reused with attribution."
+
+exclude:
+  - README.md
