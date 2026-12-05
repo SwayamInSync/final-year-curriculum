@@ -44,6 +44,8 @@ This course builds fluency in Python, the programme's language for interviews, d
 | Practice | [Striver's A2Z DSA Sheet](https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet): "Beginner Problems" section | All 83 items |
 | Reference table | [Python Time Complexity (python.org wiki)](https://wiki.python.org/moin/TimeComplexity) | Whole page |
 
+**Plus-only items:** 33 of the beginner items (all 22 patterns and 11 others) are Plus-only on takeUforward. Solve them through the free equivalents in [A2 Annex B](A2-dsa.md#annex-b-free-equivalents-for-plus-only-a2z-items), items B1–B33.
+
 **Optional reading:** Allen B. Downey, [*Think Python*, 3rd ed.](https://allendowney.github.io/ThinkPython/) (free online). Consult the [official Python tutorial](https://docs.python.org/3/tutorial/) when a language detail is unclear.
 
 ## 5. Syllabus

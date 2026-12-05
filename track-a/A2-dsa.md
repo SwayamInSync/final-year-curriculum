@@ -50,7 +50,7 @@ From week 8, students take part in the weekly LeetCode contest to build speed un
 | Revision list | [Grind 75 (Tech Interview Handbook)](https://www.techinterviewhandbook.org/grind75) | All 75, timed, in weeks 21–22 |
 | Contests | [LeetCode Weekly and Biweekly Contests](https://leetcode.com/contest/) | Every weekly contest from week 8 |
 
-**How to use the A2Z sheet free of charge:** a free takeUforward account is enough to track progress. For each item, use the YouTube lecture, the written article, and the linked practice problem. TUF+ is not required. Twenty-one items link to LeetCode Premium problems; Annex B gives a free substitute problem for each.
+**How to use the A2Z sheet free of charge:** a free takeUforward account is enough to track progress. For each item, use the YouTube lecture, the written article, and the linked practice problem. TUF+ is not required. 103 practice items are Plus-only on takeUforward; [Annex B](#annex-b-free-equivalents-for-plus-only-a2z-items) gives the same problem on a free judge (GeeksforGeeks, Naukri Code360, or LeetCode) for each.
 
 **Optional reading:** [MIT 6.006 Introduction to Algorithms, Spring 2020 (MIT OpenCourseWare)](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/) for proofs and formal analysis.
 
@@ -140,7 +140,7 @@ Tries and binary tries for XOR queries. Rabin–Karp, the Z-function, and KMP. S
 
 ## 8. Completion requirements
 
-- All A2Z items from "Sorting" to "Maths" (with Annex B substitutes), all 69 supplement problems, and all 80 CSES problems completed.
+- All A2Z items from "Sorting" to "Maths" (Plus-only items solved through their Annex B equivalents), all 69 supplement problems, and all 80 CSES problems completed.
 - At least 12 contests attended.
 - End-course examination ≥ 40%; overall ≥ 50%.
 
@@ -222,33 +222,121 @@ All problems are free on LeetCode. E = easy, M = medium, H = hard.
 | A68 | 20 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) (Fenwick tree) | M |
 | A69 | 20 | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | H |
 
-## Annex B: Free substitutes for premium-linked A2Z items
+## Annex B: Free equivalents for Plus-only A2Z items
 
-Twenty-one A2Z items link to LeetCode Premium problems. Their A2Z lectures and articles are free. For each one, students watch the lecture and then solve the free substitute below, which tests the same technique.
+takeUforward marks 103 practice items on the A2Z sheet as Plus items: solving them on takeUforward needs a paid TUF+ subscription. Their YouTube lectures stay free, and most have a free article. For each item, solve the free equivalent below instead. It is the same problem on a free judge; where the wording, input format, or return value differs, the note says how.
 
-| # | A2Z section | A2Z item | Free substitute |
-|---|-------------|----------|-----------------|
-| B1 | Beginner (CRP-A1) | Check if the Number is Armstrong | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) (LeetCode) |
-| B2 | Arrays | Leaders in an Array | [Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) (LeetCode) |
-| B3 | Arrays | Longest Subarray with Sum K | [Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) (LeetCode) |
-| B4 | Binary Search | Minimise Max Distance to Gas Station | [Minimized Maximum of Products Distributed to Any Store](https://leetcode.com/problems/minimized-maximum-of-products-distributed-to-any-store/) (LeetCode) |
-| B5 | Binary Search | Matrix Median | [Kth Smallest Element in a Sorted Matrix](https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/) (LeetCode) |
-| B6 | Linked-List | Add One to a Number Represented by LL | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) (LeetCode) |
-| B7 | Sliding Window | Longest Substring With At Most K Distinct Characters | [Distinct Values Subarrays II](https://cses.fi/problemset/task/2428) (CSES) |
-| B8 | Sliding Window | Minimum Window Subsequence | [Number of Matching Subsequences](https://leetcode.com/problems/number-of-matching-subsequences/) (LeetCode) |
-| B9 | Stack / Queues | Celebrity Problem | [Find the Town Judge](https://leetcode.com/problems/find-the-town-judge/) (LeetCode) |
-| B10 | Binary Trees | Boundary Traversal | [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/) (LeetCode), then implement boundary traversal and test it locally |
-| B11 | Binary Search Trees | Inorder Successor and Predecessor in BST | [Closest Nodes Queries in a Binary Search Tree](https://leetcode.com/problems/closest-nodes-queries-in-a-binary-search-tree/) (LeetCode) |
-| B12 | Binary Search Trees | Largest BST in Binary Tree | [Maximum Sum BST in Binary Tree](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/) (LeetCode) |
-| B13 | Heaps | Minimum Cost to Connect Sticks | [Minimum Operations to Exceed Threshold Value II](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-ii/) (LeetCode) |
-| B14 | Graphs | Connected Components | [Building Roads](https://cses.fi/problemset/task/1666) (CSES) |
-| B15 | Graphs | Number of Distinct Islands | [Count Sub Islands](https://leetcode.com/problems/count-sub-islands/) (LeetCode) |
-| B16 | Graphs | Alien Dictionary | [Build a Matrix With Conditions](https://leetcode.com/problems/build-a-matrix-with-conditions/) (LeetCode) |
-| B17 | Graphs | Find the MST Weight | [Road Reparation](https://cses.fi/problemset/task/1675) (CSES) |
-| B18 | Graphs | Number of Islands II | [Road Construction](https://cses.fi/problemset/task/1676) (CSES) |
-| B19 | Tries | Trie Implementation and Advanced Operations | [Map Sum Pairs](https://leetcode.com/problems/map-sum-pairs/) (LeetCode) |
-| B20 | Tries | Longest Word with All Prefixes | [Longest Word in Dictionary](https://leetcode.com/problems/longest-word-in-dictionary/) (LeetCode) |
-| B21 | Tries | Number of Distinct Substrings in a String | [Distinct Substrings](https://cses.fi/problemset/task/2105) (CSES) |
+Items B1–B33 belong to the "Beginner Problems" section, which is taught in [CRP-A1](A1-python-fundamentals.md). Every other A2Z item is free on takeUforward with a free account; solve those there, even where the sheet's LeetCode link is a Premium problem.
+
+Three items (B30, B61, B70) have no free judge for the same problem. The note gives the free route for each.
+
+Verified December 2026. If takeUforward changes which items are Plus-only, use this rule: solve on takeUforward when the item is free, and here when it is not.
+
+| # | A2Z section | A2Z item | Free equivalent | Note |
+|---|-------------|----------|-----------------|------|
+| B1 | Beginner: Patterns | Pattern 1 | [N-Forest](https://www.naukri.com/code360/problems/n-forest_6570177) (Code360) |  |
+| B2 | Beginner: Patterns | Pattern 2 | [N/2-Forest](https://www.naukri.com/code360/problems/n-2-forest_6570178) (Code360) |  |
+| B3 | Beginner: Patterns | Pattern 3 | [N-Triangles](https://www.naukri.com/code360/problems/n-triangles_6573689) (Code360) |  |
+| B4 | Beginner: Patterns | Pattern 4 | [Triangle](https://www.naukri.com/code360/problems/triangle_6573690) (Code360) |  |
+| B5 | Beginner: Patterns | Pattern 5 | [Seeding](https://www.naukri.com/code360/problems/seeding_6581892) (Code360) |  |
+| B6 | Beginner: Patterns | Pattern 6 | [Reverse Number Triangle](https://www.naukri.com/code360/problems/reverse-number-triangle_6581889) (Code360) |  |
+| B7 | Beginner: Patterns | Pattern 7 | [Star Triangle](https://www.naukri.com/code360/problems/star-triangle_6573671) (Code360) |  |
+| B8 | Beginner: Patterns | Pattern 8 | [Reverse Star Triangle](https://www.naukri.com/code360/problems/reverse-star-triangle_6573685) (Code360) |  |
+| B9 | Beginner: Patterns | Pattern 9 | [Star Diamond](https://www.naukri.com/code360/problems/star-diamond_6573686) (Code360) |  |
+| B10 | Beginner: Patterns | Pattern 10 | [Rotated Triangle](https://www.naukri.com/code360/problems/rotated-triangle_6573688) (Code360) |  |
+| B11 | Beginner: Patterns | Pattern 11 | [Binary Number Triangle](https://www.naukri.com/code360/problems/binary-number-triangle_6581890) (Code360) |  |
+| B12 | Beginner: Patterns | Pattern 12 | [Number Crown](https://www.naukri.com/code360/problems/number-crown_6581894) (Code360) |  |
+| B13 | Beginner: Patterns | Pattern 13 | [Increasing Number Triangle](https://www.naukri.com/code360/problems/increasing-number-triangle_6581893) (Code360) |  |
+| B14 | Beginner: Patterns | Pattern 14 | [Increasing Letter Triangle](https://www.naukri.com/code360/problems/increasing-letter-triangle_6581897) (Code360) |  |
+| B15 | Beginner: Patterns | Pattern 15 | [Reverse Letter Triangle](https://www.naukri.com/code360/problems/reverse-letter-triangle_6581906) (Code360) |  |
+| B16 | Beginner: Patterns | Pattern 16 | [Alpha-Ramp](https://www.naukri.com/code360/problems/alpha-ramp_6581888) (Code360) |  |
+| B17 | Beginner: Patterns | Pattern 17 | [Alpha Hill](https://www.naukri.com/code360/problems/alpha-hill_6581921) (Code360) |  |
+| B18 | Beginner: Patterns | Pattern 18 | [Alpha-Triangle](https://www.naukri.com/code360/problems/alpha-triangle_6581429) (Code360) |  |
+| B19 | Beginner: Patterns | Pattern 19 | [Symmetric Void](https://www.naukri.com/code360/problems/symmetric-void_6581919) (Code360) |  |
+| B20 | Beginner: Patterns | Pattern 20 | [Symmetry](https://www.naukri.com/code360/problems/symmetry_6581914) (Code360) |  |
+| B21 | Beginner: Patterns | Pattern 21 | [Ninja And The Star Pattern I](https://www.naukri.com/code360/problems/ninja-and-the-star-pattern-i_6581920) (Code360) |  |
+| B22 | Beginner: Patterns | Pattern 22 | [Ninja And The Number Pattern](https://www.naukri.com/code360/problems/ninja-and-the-number-pattern-i_6581959) (Code360) |  |
+| B23 | Beginner: Basic Maths | Count all Digits of a Number | [Count Digits in Number](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) (GeeksforGeeks) |  |
+| B24 | Beginner: Basic Maths | Count number of odd digits in a number | [Count Odd Digits](https://jutge.org/problems/X52586_en) (Jutge.org) |  |
+| B25 | Beginner: Basic Maths | Return the Largest Digit in a Number | [maxDigit](https://codingbat.com/prob/p248809) (CodingBat) |  |
+| B26 | Beginner: Basic Maths | Check for Prime Number | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) (GeeksforGeeks) |  |
+| B27 | Beginner: Basic Arrays | Sum of Array Elements | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-of-array2326/1) (GeeksforGeeks) |  |
+| B28 | Beginner: Basic Arrays | Count of odd numbers in Array | [Count Odd and Even](https://www.geeksforgeeks.org/problems/count-odd-even/1) (GeeksforGeeks) | Returns both counts; the odd count is the TUF answer. |
+| B29 | Beginner: Basic Arrays | Check if the Array is Sorted I | [Check Sorted Array](https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1) (GeeksforGeeks) |  |
+| B30 | Beginner: Basic Hashing | Sum of Highest and Lowest Frequency | None | No free judge hosts this problem. Read the statement on takeUforward and test against its examples. |
+| B31 | Beginner: Basic Recursion | Sum of Array Elements II | [Sum of Array](https://www.geeksforgeeks.org/problems/sum-of-array2326/1) (GeeksforGeeks) | Solve recursively. |
+| B32 | Beginner: Basic Recursion | Check if a Number is Prime or Not | [Prime Number](https://www.geeksforgeeks.org/problems/prime-number2314/1) (GeeksforGeeks) | Solve recursively. |
+| B33 | Beginner: Basic Recursion | Check if the Array is Sorted II | [Check Sorted Array](https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1) (GeeksforGeeks) | Solve recursively. |
+| B34 | Arrays | Linear Search | [Array Search](https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1) (GeeksforGeeks) |  |
+| B35 | Arrays | Union of two sorted arrays | [Union of 2 Sorted Arrays](https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1) (GeeksforGeeks) |  |
+| B36 | Arrays | Leaders in an Array | [Array Leaders](https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1) (GeeksforGeeks) | GfG counts equal elements as leaders (≥); TUF uses strictly greater. |
+| B37 | Hashing | Longest subarray with sum K | [Longest Subarray with Sum K](https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1) (GeeksforGeeks) |  |
+| B38 | Hashing | Largest Subarray with Sum 0 | [Largest Subarray with 0 Sum](https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1) (GeeksforGeeks) |  |
+| B39 | Hashing | Count subarrays with given XOR K | [Count Subarrays with XOR](https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1) (GeeksforGeeks) |  |
+| B40 | Binary Search | Find Nth root of a number | [Nth Root of M](https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1) (GeeksforGeeks) |  |
+| B41 | Binary Search | Minimise Max Distance to Gas Station | [Minimize Max Distance of Adjacent Gas Stations](https://www.geeksforgeeks.org/problems/minimize-max-distance-to-gas-station/1) (GeeksforGeeks) |  |
+| B42 | Binary Search | Matrix Median | [Median in a Row-Wise Sorted Matrix](https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1) (GeeksforGeeks) |  |
+| B43 | Recursion | Reverse a Stack | [Reverse a Stack](https://www.geeksforgeeks.org/problems/reverse-a-stack/1) (GeeksforGeeks) | Use recursion only, as the TUF statement requires. |
+| B44 | Recursion | Rat in a Maze | [Rat in Maze](https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1) (GeeksforGeeks) |  |
+| B45 | Linked List | Traversal in Linked List | [Linked List Traversal](https://www.geeksforgeeks.org/problems/print-linked-list-elements/1) (GeeksforGeeks) |  |
+| B46 | Linked List | Find the length of the Linked List | [Length of Linked List](https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1) (GeeksforGeeks) |  |
+| B47 | Linked List | Search in Linked List | [Search in Linked List](https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1) (GeeksforGeeks) |  |
+| B48 | Linked List | Convert Array to Doubly Linked List | [Doubly Linked List from an Array](https://www.geeksforgeeks.org/problems/introduction-to-doubly-linked-list/1) (GeeksforGeeks) |  |
+| B49 | Linked List | Add one to a number represented by LL | [Add 1 to a Linked List Number](https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1) (GeeksforGeeks) |  |
+| B50 | Bit Manipulation | Check if the i-th bit is Set or Not | [Check K-th Bit](https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1) (GeeksforGeeks) |  |
+| B51 | Bit Manipulation | Check if a Number is Odd or Not | [Odd or Even](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) (GeeksforGeeks) | GfG returns true for even; TUF returns true for odd. |
+| B52 | Bit Manipulation | Set the Rightmost Unset Bit | [Set Rightmost Unset Bit](https://www.geeksforgeeks.org/problems/set-the-rightmost-unset-bit4436/1) (GeeksforGeeks) |  |
+| B53 | Bit Manipulation | XOR of numbers in a given range | [XOR of Number Range](https://www.geeksforgeeks.org/problems/find-xor-of-numbers-from-l-to-r/1) (GeeksforGeeks) |  |
+| B54 | Greedy | Shortest Job First | [Shortest Job First](https://www.geeksforgeeks.org/problems/shortest-job-first/1) (GeeksforGeeks) |  |
+| B55 | Greedy | Job Sequencing Problem | [Job Sequencing Problem](https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1) (GeeksforGeeks) |  |
+| B56 | Greedy | Minimum number of platforms required for a railway | [Minimum Platforms](https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1) (GeeksforGeeks) |  |
+| B57 | Sliding Window / Two Pointer | Max Consecutive Ones III | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) (LeetCode) |  |
+| B58 | Sliding Window / Two Pointer | Longest Substring With At Most K Distinct Characters | [Longest Sub-string with at most K Distinct Characters](https://www.naukri.com/code360/problems/longest-sub-string-with-at-most-k-distinct-characters_699944) (Code360) |  |
+| B59 | Sliding Window / Two Pointer | Minimum Window Subsequence | [Minimum Window Subsequence](https://www.geeksforgeeks.org/problems/minimum-window-subsequence/1) (GeeksforGeeks) |  |
+| B60 | Stack / Queues | Infix to Postfix Conversion | [Infix to Postfix](https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1) (GeeksforGeeks) |  |
+| B61 | Stack / Queues | Infix to Prefix Conversion | None | No free judge hosts this problem. It is infix-to-postfix on the reversed string (swap the brackets), then the result reversed. Write it, then test it by feeding your output into your judged Prefix to Infix solution. |
+| B62 | Stack / Queues | Prefix to Infix Conversion | [Prefix to Infix Conversion](https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1) (GeeksforGeeks) |  |
+| B63 | Stack / Queues | Prefix to Postfix Conversion | [Prefix to Postfix Conversion](https://www.geeksforgeeks.org/problems/prefix-to-postfix-conversion/1) (GeeksforGeeks) |  |
+| B64 | Stack / Queues | Postfix to Infix Conversion | [Postfix to Infix Conversion](https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1) (GeeksforGeeks) |  |
+| B65 | Stack / Queues | Postfix to Prefix Conversion | [Postfix to Prefix Conversion](https://www.geeksforgeeks.org/problems/postfix-to-prefix-conversion/1) (GeeksforGeeks) |  |
+| B66 | Stack / Queues | Celebrity Problem | [Celebrity Problem](https://www.geeksforgeeks.org/problems/the-celebrity-problem/1) (GeeksforGeeks) |  |
+| B67 | Binary Trees | Boundary Traversal | [Tree Boundary Traversal](https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1) (GeeksforGeeks) |  |
+| B68 | Binary Trees | Top View of BT | [Top View of Binary Tree](https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1) (GeeksforGeeks) |  |
+| B69 | Binary Trees | Bottom View of BT | [Bottom View of Binary Tree](https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1) (GeeksforGeeks) |  |
+| B70 | Binary Trees | Requirements needed to construct a unique BT | None | A yes/no concept question; no judge needed. The answer is true only when inorder is one of the two traversals. Confirm it from the lecture. |
+| B71 | Binary Search Trees | Inorder successor and predecessor in BST | [Predecessor and Successor in BST](https://www.geeksforgeeks.org/problems/predecessor-and-successor/1) (GeeksforGeeks) |  |
+| B72 | Binary Search Trees | Largest BST in Binary Tree | [Largest BST Subtree](https://www.geeksforgeeks.org/problems/largest-bst/1) (GeeksforGeeks) |  |
+| B73 | Heaps | Heapify Algorithm | [Binary Heap Operations](https://www.geeksforgeeks.org/problems/operations-on-binary-min-heap/1) (GeeksforGeeks) | Its delete-at-index operation needs the same sift-up and sift-down routine. |
+| B74 | Heaps | Build heap from a given Array | [Build Min Heap](https://www.naukri.com/code360/problems/build-min-heap_1171167) (Code360) |  |
+| B75 | Heaps | Implement Min Heap | [Min Heap Implementation](https://www.naukri.com/code360/problems/min-heap-implementation_5480527) (Code360) |  |
+| B76 | Heaps | Implement Max Heap | [Min Heap](https://www.naukri.com/code360/problems/min-heap_4691801) (Code360) | No free max-heap judge exists. Write the max-heap, then submit it here with the comparison flipped; nothing else changes. |
+| B77 | Heaps | Check if an array represents a min heap | [Check if Array is Max Heap](https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1) (GeeksforGeeks) | Max-heap version; the check is identical with the comparison flipped. |
+| B78 | Heaps | Convert Min Heap to Max Heap | [Convert Min Heap To Max Heap](https://www.naukri.com/code360/problems/convert-min-heap-to-max-heap_1381084) (Code360) |  |
+| B79 | Heaps | Minimum Cost to Connect Sticks | [Min Cost to Connect Ropes](https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1) (GeeksforGeeks) |  |
+| B80 | Graphs | Traversal Techniques | [BFS of Graph](https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1) (GeeksforGeeks) and [DFS of Graph](https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1) (GeeksforGeeks) |  |
+| B81 | Graphs | Connected Components | [Connected Components in Undirected](https://www.geeksforgeeks.org/problems/connected-components-in-an-undirected-graph/1) (GeeksforGeeks) | Returns the components; their count is the TUF answer. |
+| B82 | Graphs | Number of distinct islands | [Number of Distinct Islands](https://www.geeksforgeeks.org/problems/number-of-distinct-islands/1) (GeeksforGeeks) |  |
+| B83 | Graphs | Detect a cycle in an undirected graph | [Undirected Graph Cycle](https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1) (GeeksforGeeks) |  |
+| B84 | Graphs | Alien Dictionary | [Alien Dictionary](https://www.geeksforgeeks.org/problems/alien-dictionary/1) (GeeksforGeeks) |  |
+| B85 | Graphs | Shortest path in DAG | [Shortest Path in Directed Acyclic Graph](https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph/1) (GeeksforGeeks) |  |
+| B86 | Graphs | Shortest path in undirected graph with unit weights | [Shortest Path in Unweighted Graph](https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1) (GeeksforGeeks) |  |
+| B87 | Graphs | Dijkstra's algorithm | [Dijkstra Algorithm](https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1) (GeeksforGeeks) |  |
+| B88 | Graphs | Print Shortest Path | [Shortest Path in Undirected Graph](https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1) (GeeksforGeeks) |  |
+| B89 | Graphs | Minimum multiplications to reach end | [Minimum Multiplications to Reach End](https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1) (GeeksforGeeks) | GfG uses modulo 1000; TUF uses 100000. |
+| B90 | Graphs | Bellman Ford algorithm | [Bellman Ford](https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1) (GeeksforGeeks) |  |
+| B91 | Graphs | Floyd Warshall algorithm | [Floyd Warshall](https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1) (GeeksforGeeks) |  |
+| B92 | Graphs | Disjoint Set | [Design Disjoint Set](https://www.geeksforgeeks.org/problems/disjoint-set-union-find/1) (GeeksforGeeks) |  |
+| B93 | Graphs | Find the MST weight | [Minimum Spanning Tree](https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1) (GeeksforGeeks) |  |
+| B94 | Graphs | Number of islands II | [Count Islands After Every Operation](https://www.geeksforgeeks.org/problems/number-of-islands/1) (GeeksforGeeks) |  |
+| B95 | Graphs | Kosaraju's algorithm | [Count Strongly Connected Components](https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1) (GeeksforGeeks) |  |
+| B96 | Graphs | Articulation point in graph | [Articulation Point](https://www.geeksforgeeks.org/problems/articulation-point-1/1) (GeeksforGeeks) |  |
+| B97 | Dynamic Programming | Frog Jump | [Frog Jump](https://www.geeksforgeeks.org/problems/geek-jump/1) (GeeksforGeeks) |  |
+| B98 | Dynamic Programming | Frog jump with K distances | [Minimal Cost of Jumps](https://www.geeksforgeeks.org/problems/minimal-cost/1) (GeeksforGeeks) |  |
+| B99 | Dynamic Programming | Unbounded knapsack | [Knapsack with Duplicate Items](https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1) (GeeksforGeeks) |  |
+| B100 | Tries | Trie Implementation and Advanced Operations | [Implement Trie II](https://www.naukri.com/code360/problems/implement-trie_1387095) (Code360) |  |
+| B101 | Tries | Longest Word with All Prefixes | [Complete String](https://www.naukri.com/code360/problems/complete-string_2687860) (Code360) |  |
+| B102 | Tries | Number of distinct substrings in a string | [Count Distinct Substrings](https://www.geeksforgeeks.org/problems/count-of-distinct-substrings/1) (GeeksforGeeks) | GfG excludes the empty substring; add 1 for the TUF answer. |
+| B103 | Strings (Advanced) | Minimum number of bracket reversals to make an expression balanced | [Minimum Bracket Reversals to Balance](https://www.geeksforgeeks.org/problems/count-the-reversals0401/1) (GeeksforGeeks) | GfG uses { } instead of ( ); the logic is identical. |
 
 ## Annex C: CSES practice set
 

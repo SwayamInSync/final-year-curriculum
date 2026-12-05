@@ -152,6 +152,7 @@ All free:
 | [LeetCode](https://leetcode.com/) | A2, A3 practice and weekly contests |
 | [takeUforward](https://takeuforward.org/) | Tracking progress on Striver's A2Z sheet (A1, A2) |
 | [CSES](https://cses.fi/) | A2, A3 practice |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/) and [Naukri Code360](https://www.naukri.com/code360) | Free equivalents for the A2Z items that are Plus-only on takeUforward (A1, A2) |
 | [Codeforces](https://codeforces.com/) and [AtCoder](https://atcoder.jp/) | A3 contests and the DP contest |
 | [Kaggle](https://www.kaggle.com/) | B2 courses, datasets, free GPUs |
 | [Hugging Face](https://huggingface.co/) | B2, B3 models and free app hosting |
